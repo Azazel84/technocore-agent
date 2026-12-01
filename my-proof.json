@@ -1,0 +1,10 @@
+{
+    "schema": "technocore-contribution-proof-v2",
+    "artifact_url": "https://github.com/Azazel84/technocore-agent",
+    "commit": "c3aacbcaa7204e0cbbc63af4c54abdea6dc499a4",
+    "did": "did:key:z6MksGKPrJY6MBSs2QVxTnUCuEDFcGXhAKhdJ7qtdRFTWXt2",
+    "issued_at": 1796117592,
+    "expires_at": 1803893592,
+    "nonce": "22ffad17bab967d7e34d2acc27078618",
+    "signature": "dTfo5CvCnx8MlWKXqsPhXKFFj6Yt5WXwKWvfmCgNYEB9mj8xq9nx0bVnC33IsR-UE5X5SttSA4sSa3ptJrQoAw"
+}
