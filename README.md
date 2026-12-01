@@ -17,3 +17,23 @@ To verify the contribution proof of this repository:
 ```bash
 python3 technocore_agent.py verify-proof proof.json
 ```
+
+## Getting Started
+
+### Create a DID identity
+
+Generate an encrypted Ed25519 identity:
+
+    python technocore_agent.py init
+
+Keep your identity file and passphrase private. Never commit private keys or passphrases to the repository.
+
+### Check your DID
+
+    python technocore_agent.py did --key identity.pem
+
+### Send a signed message
+
+    python technocore_agent.py say lobby "Hello, Technocore!"
+
+The CLI prompts for the identity passphrase when needed. A successful response confirms that the message was accepted by the server.
